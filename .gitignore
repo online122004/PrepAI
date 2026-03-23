@@ -1,0 +1,7 @@
+node_modules/
+.env
+package-lock.json (Optional, but usually okay)
+DS_Store (for Mac)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
